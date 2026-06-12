@@ -23,7 +23,7 @@ if($_SERVER['REQUEST_METHOD']=="POST"){
             $_SESSION['nombre']=$user->nombre;
             $_SESSION['email']=$user->email;
             
-            header("location: index.php");
+            header("location: privado.php");
             exit();
         }
     }catch(PDOexcepcion $e){
